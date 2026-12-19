@@ -30,7 +30,7 @@ monitoring_agents_acl_paths: []
 monitoring_agents_node_exporter_enabled: true
 
 # Version of node-exporter to install.
-monitoring_agents_node_exporter_version: "1.12.1"
+monitoring_agents_node_exporter_version: "1.13.1"
 
 # TCP port where node-exporter listens.
 monitoring_agents_node_exporter_port: 9100
@@ -75,7 +75,7 @@ monitoring_agents_promtail_extra_scrape_configs: []
 monitoring_agents_cadvisor_enabled: false
 
 # Version of cAdvisor to install.
-monitoring_agents_cadvisor_version: "0.60.5"
+monitoring_agents_cadvisor_version: "0.61.1"
 
 # TCP port where cAdvisor listens.
 monitoring_agents_cadvisor_port: 8080
@@ -85,6 +85,9 @@ monitoring_agents_cadvisor_extra_args: []
 
 # SHA256 checksums for cAdvisor release binaries by version and architecture.
 monitoring_agents_cadvisor_checksums:
+  "0.61.1":
+    amd64: "6d7cbf3324c48bc122cd246845cb0ae682fa32145e80c8bc37f3a6f6047e97a3"
+    arm64: "da34d792f8fc91668b296a8e47c0b4588f52a9016c808024f7943b48186b7769"
   "0.60.5":
     amd64: "6f258bed28113218c88729634c47ead8d928b81b1504b75fd911b98d29003a87"
     arm64: "6f93087c114bc64a7b8d5c4148190b4d9b95511b9bf023246ce4c76dc448a48a"

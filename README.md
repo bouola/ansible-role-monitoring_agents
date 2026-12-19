@@ -26,7 +26,7 @@ Galaxy FQCN: `bouola.monitoring_agents`
 | `monitoring_agents_user_shell` | string | `/usr/sbin/nologin` | Login shell assigned to the monitoring agent system user. |
 | `monitoring_agents_acl_paths` | list | `[]` | Existing paths granted ACLs for `monitoring_agents_group`. Each entry requires `path`, `permissions`, `recursive`, and `default_acl`, and accepts an optional `systemd_unit` for runtime sockets. |
 | `monitoring_agents_node_exporter_enabled` | boolean | `true` | Whether node-exporter is installed and managed. |
-| `monitoring_agents_node_exporter_version` | string | `1.12.1` | Version of node-exporter to install. |
+| `monitoring_agents_node_exporter_version` | string | `1.13.1` | Version of node-exporter to install. |
 | `monitoring_agents_node_exporter_port` | integer | `9100` | TCP port where node-exporter listens. |
 | `monitoring_agents_node_exporter_listen_address` | string | `""` | IPv4 address node-exporter binds to. An empty string listens on all interfaces; set a private address on hosts with a public interface. |
 | `monitoring_agents_node_exporter_extra_args` | list | `[]` | Additional CLI flags passed to node-exporter. |
@@ -41,7 +41,7 @@ Galaxy FQCN: `bouola.monitoring_agents`
 | `monitoring_agents_promtail_log_paths` | list | `[]` | File scrape configurations. Each entry requires `path` and optionally accepts `labels`. |
 | `monitoring_agents_promtail_extra_scrape_configs` | list | `[]` | Additional promtail `scrape_configs` entries. |
 | `monitoring_agents_cadvisor_enabled` | boolean | `false` | Whether cAdvisor is installed and managed. |
-| `monitoring_agents_cadvisor_version` | string | `0.60.5` | Version of cAdvisor to install. |
+| `monitoring_agents_cadvisor_version` | string | `0.61.1` | Version of cAdvisor to install. |
 | `monitoring_agents_cadvisor_port` | integer | `8080` | TCP port where cAdvisor listens. |
 | `monitoring_agents_cadvisor_extra_args` | list | `[]` | Additional CLI flags passed to cAdvisor. |
 | `monitoring_agents_cadvisor_checksums` | dict | version map | SHA256 checksums for cAdvisor release binaries by version and architecture. Add the matching checksum when changing `monitoring_agents_cadvisor_version`. |
