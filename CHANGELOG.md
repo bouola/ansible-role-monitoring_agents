@@ -1,3 +1,10 @@
+## [1.2.2](https://github.com/bouola/ansible-role-monitoring_agents/compare/v1.2.1...v1.2.2) (2026-12-20)
+
+
+### Bug Fixes
+
+* **defaults:** bump node-exporter to 1.13.1 and cAdvisor to 0.61.1 ([a71a695](https://github.com/bouola/ansible-role-monitoring_agents/commit/a71a6954f4df15508f9627e713752eec3a02168a))
+
 ## [1.2.1](https://github.com/bouola/ansible-role-monitoring_agents/compare/v1.2.0...v1.2.1) (2026-09-30)
 
 
